@@ -2,6 +2,8 @@
 
 A soft, muted colorscheme for Neovim based on the [Compline](https://github.com/jblais493/compline) theme
 
+![cover](https://files.stevedylan.dev/compline-nvim.png)
+
 ## Features
 
 - Support for Neovim's built-in LSP
