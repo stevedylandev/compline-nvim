@@ -1,7 +1,5 @@
 # compline-nvim
 
-![cover](https://files.stevedylan.dev/darkmatter-nvim.png)
-
 A soft, muted colorscheme for Neovim based on the [Compline](https://github.com/jblais493/compline) theme
 
 ## Features
