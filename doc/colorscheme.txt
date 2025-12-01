@@ -1,0 +1,14 @@
+*compline-nvim.txt* Neovim colorscheme based on Compline
+
+Author:  Steve Simkins (stevedylandev) <hello@stevedylan.dev>
+Original theme by jblais493: https://github.com/jblais493/compline
+
+INTRODUCTION                                                    *compline-nvim*
+===========================================================================
+
+Colorschemes can be accessed with |:colorscheme|.
+>
+    :colorscheme compline
+<
+
+vim:tw=78:ts=8:ft=help:norl:
